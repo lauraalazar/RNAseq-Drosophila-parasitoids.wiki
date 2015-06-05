@@ -1,4 +1,14 @@
 Welcome to the RNAseq-Drosophila-parasitoids wiki!
-#Basic Inoformation
+
+ {|
+|+ Basic Information of Samples 
+|  Orange    ||   Apple   ||   more
+|-
+|   Bread    ||   Pie     ||   more
+|-
+|   Butter   || Ice cream ||  and more
+
+|}
+
 #Re-annotation of non-melanogaster Drosophila
 
